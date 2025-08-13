@@ -1,0 +1,530 @@
+:root {
+  font-size: 62.5%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+.sec0 {
+  position: relative; 
+  overflow: hidden;   
+}
+
+.sec0::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url(project-1-keyverge-JanaJalil/consultation-bg.png);
+  background-size: cover;
+  background-position: center;
+  transform: scaleY(-1); 
+  z-index: -1;
+}
+
+.navbar {
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding-top: 2rem; 
+  display: flex; 
+  justify-content: center; 
+}
+
+.navbar-content {
+  width: 90%; 
+  max-width: 1200px; 
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  font-size: 1.7rem;
+  background-color: #000000;
+  border-radius: 20rem;
+  padding: 1.5rem 2rem; 
+  box-sizing: border-box; 
+}
+
+.contact {
+  margin-right: 40px;
+}
+
+.navbar-content img {
+  height: 2.5rem;
+  margin: 0 auto;
+}
+
+.About {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  margin-left: 20px;
+}
+
+.about-nav {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.about-img-section {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-img-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.text-block {
+  position: relative;
+  z-index: 2;
+}
+
+.designs {
+  display: flex;
+  font-size: 3rem;
+  font-family: "Michroma";
+  color: #000000;
+  justify-content: flex-start;
+  text-align: left;
+  margin-top: 3rem;
+  opacity: 1;
+}
+
+.description {
+  display: flex;
+  font-size: 1.5rem;
+  font-family: "Montserrat";
+  color: #000000;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.sec2 {
+  margin: 4rem;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #c0c0c0;
+  padding: 20px;
+}
+
+.accordion-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-family: "Michroma";
+  font-size: 1.5rem;
+  color: #333333;
+  line-height: 1.4;
+  cursor: pointer;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  position: relative;
+}
+
+.asked-questions {
+  margin-top: 5rem;
+  font-family: "Michroma";
+}
+
+.accordion-body{
+  font-size: 1.3rem;
+  font-family: "Montserrat";
+  color: #000000;
+}
+
+.ans-question {
+  font-size: 4rem;
+  color: #000000;
+  opacity: 1;
+  display: flex;
+  align-items: flex-end;
+  text-align: right;
+}
+
+
+.sec3 {
+  background-color: #2d2d2d;
+}
+
+.team-box {
+  background-color: #daa425;
+  margin-bottom: 4rem;
+  padding: 5rem;
+        margin-left: 4rem;
+
+}
+
+.team-title {
+  color: white;
+  font-family: "Michroma";
+  font-size: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.team-img {
+  width: 11rem;
+  height: 11rem;
+  object-fit: cover;
+  clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+  flex-shrink: 0;
+}
+
+.team-name {
+  color: white;
+  font-family: "Michroma";
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.team-role {
+  color: #a6a6a6;
+  font-family: "Montserrat";
+  font-size: 1.75rem;
+}
+
+#answer-question1 {
+  color: #333333;
+  font-family: "Montserrat";
+}
+
+.faq-answer {
+  display: none;
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-family: "Montserrat";
+}
+
+.faq-answer.active {
+  display: block;
+}
+
+.arrow-icon.rotated {
+  transform: rotate(180deg);
+  transition: 0.3s all;
+}
+
+.sec4 {
+  padding: 1rem;
+ background-image: url(project-1-keyverge-JanaJalil/consultation-bg.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.team-img2 {
+  width: 14rem;
+  height: 14rem;
+  object-fit: cover;
+  clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+  flex-shrink: 0;
+}
+
+.book-cons {
+  font-family: "Michroma";
+  font-size: 3rem;
+}
+
+.contact-us {
+  background-color: #2d2d2d;
+  font-family: "Michroma";
+  color: white;
+  align-items: center;
+  border-style: none;
+  opacity: 1;
+  width: 20rem;
+  min-height: 4rem;
+}
+
+.footer {
+  background-color: #2d2d2d;
+}
+
+.in-touch {
+  font-family: "Michroma";
+  padding: 6rem;
+  font-size: 4rem;
+  color: white;
+}
+
+.footer-body {
+  display: flex;
+}
+
+.contact-info {
+  color: white;
+}
+
+.nb,
+.address,
+.email {
+  font-family: "Michroma";
+  font-size: 2rem;
+  font-weight: lighter;
+}
+
+.phone-nb,
+.address-town,
+.email-address {
+  font-family: "Montserrat";
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.email-info {
+  margin-top: 8rem;
+}
+
+.end-section {
+  background-color: #000000;
+  padding-top: 6rem;
+}
+
+.building-footer {
+  margin-bottom: -140px;
+  z-index: 2;
+}
+
+.About-end {
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  margin-top: 13rem;
+  font-weight: lighter;
+  padding: 1rem;
+}
+
+.all-rights {
+  font-size: 2rem;
+  color: #686868;
+}
+
+.fb,
+.ig {
+  width: 3rem;
+  height: 3rem;
+}
+
+.info-row {
+  border-bottom: 0.15rem solid #ffffff;
+}
+
+@media (max-width: 1024px) {
+  .ans-question {
+    text-align: left;
+    font-size: 3rem;
+  }
+  .navbar {
+    padding-top: 1rem; 
+  }
+  .navbar-content {
+    padding: 1rem 1.5rem; 
+    font-size: 1.5rem;
+  }
+  .navbar-content img {
+    height: 2.2rem; 
+  }
+  .About {
+    gap: 1rem; 
+    margin-left: 0;
+  }
+  .about-nav {
+    font-size: 1.3rem; 
+  }
+  .contact {
+    margin-right: 0; 
+  }
+  .team-box {
+    padding: 2rem;
+  }
+  .team-box h1 {
+    font-size: 1.5rem;
+  }
+  .team-img,
+  .team-img2 {
+    width: 10rem;
+    height: 10rem;
+  }
+  .team-name,
+  .team-role,
+  .book-cons {
+    font-size: 1.5rem;
+  }
+
+  .faq-answer{
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding-top: 0.5rem; 
+  }
+  .navbar-content {
+    padding: 0.75rem 1rem; 
+    font-size: 1.4rem;
+  }
+  .navbar-content img {
+    height: 1.8rem; 
+  }
+  .About {
+    gap: 0.8rem; 
+  }
+  .about-nav {
+    font-size: 1.1rem; 
+  }
+  .sec0 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    right: 0; 
+    padding: 2rem;
+  }
+  .about-img-section {
+    height: 50vh;
+  }
+  .faq-question {
+    font-size: 1.2rem;
+    
+  }
+  .ans-question {
+    font-size: 2rem;
+  }
+  .team-box {
+    padding: 2rem;
+  }
+  .team-box h1 {
+    font-size: 1.5rem;
+  }
+  .team-img,
+  .team-img2 {
+    width: 7rem;
+    height: 7rem;
+  }
+  .team-name,
+  .team-role,
+  .book-cons {
+    font-size: 1.5rem;
+  }
+  .in-touch {
+    padding: 3rem;
+    font-size: 2.5rem;
+  }
+  .contact-info {
+    margin-top: -1rem;
+  }
+  .nb,
+  .address,
+  .email {
+    font-size: 1.6rem;
+  }
+  .phone-nb,
+  .address-town,
+  .email-address {
+    font-size: 1.6rem;
+  }
+  .email-info {
+    margin-top: 1.5rem;
+  }
+  .end-section {
+    padding-top: 2rem;
+  }
+  .About-end {
+    margin-top: 1rem;
+    font-size: 1.4rem;
+  }
+  .all-rights {
+    font-size: 1.4rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 150px;
+    margin-right: 2rem;
+  }
+   .faq-answer{
+    font-size: 1.2rem;
+  }
+.designs {
+    font-size: 1.8rem;
+  }
+  .description{
+        font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-content {
+    padding: 0.5rem 0.75rem; 
+    font-size: 1.1rem; 
+  }
+  .navbar-content img {
+    height: 1.5rem;
+  }
+  .About {
+    gap: 0.5rem; 
+  }
+  .faq-question {
+    font-size: 1.2rem;
+    
+  }
+  .about-nav {
+    font-size: 0.8rem; 
+  }
+  .designs {
+    font-size: 1rem;
+  }
+  .description {
+    font-size: 1.2rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 290px;
+    margin-right: 2rem;
+  }
+  .sec1-back {
+    display: flex;
+  }
+
+   .faq-answer{
+    font-size: 1.2rem;
+  }
+
+  .description{
+        font-size: 1.2rem;
+  }
+}
+

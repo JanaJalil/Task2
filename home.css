@@ -1,0 +1,955 @@
+:root {
+  font-size: 62.5%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+#section1 {
+  position: relative;
+  width: 100vw;
+}
+
+#hero-Video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.control-buttons {
+  position: absolute;
+  top: 2rem;
+  right: 4rem;
+  display: flex;
+  gap: 1rem;
+  z-index: 10;
+}
+
+.rounded-circle {
+  display: flex;
+  justify-content: space-between;
+  left: 2.5rem;
+  width: 2rem;
+  height: 2rem;
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.setting-click {
+  position: relative;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.setting-bottun {
+  padding: 0.25rem;
+  border-radius: 1rem;
+  border-style: none;
+  background-color: #000000;
+  color: white;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.setting-options {
+  display: none;
+  background-color: white;
+  border-radius: 2rem;
+  padding: 0.75rem;
+}
+
+.rounded-circle2 {
+  position: relative;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#setting-img {
+  width: 3rem;
+  height: 3rem;
+}
+
+.hero-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  transition: opacity 0.5s ease;
+  background: transparent;
+}
+
+.hero-content {
+  text-align: center;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-title {
+  font-family: "Michroma", sans-serif;
+  letter-spacing: 0rem;
+  color: #ffffff;
+  font-size: 4.2rem;
+  margin: 0;
+  opacity: 1;
+}
+
+.video-top-title,
+.video-bottom-title {
+  font-family: "Michroma", sans-serif;
+  font-weight: bold;
+  letter-spacing: 0rem;
+  color: #ffffff;
+  font-size: 2rem;
+  opacity: 0.15;
+}
+
+.video-top-title {
+  margin-bottom: 2.5rem;
+}
+
+.video-bottom-title {
+  margin-top: 2.5rem;
+}
+
+.hero-swiper .swiper-slide:not(.swiper-slide-active) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.swiper {
+    overflow: visible !important;
+}
+
+
+.hero-swiper {
+  margin-bottom: 40rem;
+}
+
+.footer-fixed {
+  position: fixed !important;
+  top: 0 !important;
+  width: 100% !important;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 20 !important;
+}
+#video-footer {
+  position: relative;
+  top: auto;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 1.7rem;
+  z-index: 10;
+  padding: 1rem;
+}
+
+
+.contact {
+  margin-right: 40px;
+}
+
+#video-footer img {
+  height: 2.5rem;
+  margin: 0 auto;
+}
+
+.About {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  margin-left: 20px;
+}
+.about-nav {
+  text-decoration: none;
+  color: white;
+}
+
+.section2 {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discover-cities {
+  font-family: "Michroma";
+  letter-spacing: 0rem;
+  color: #000000;
+  padding: 1rem;
+  font-size: 3rem;
+}
+
+.view-cities {
+  font-family: "Michroma";
+  font-size: 1rem;
+  letter-spacing: 0rem;
+  color: #000000;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.horizontal-arrow {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+.section2 {
+  padding: 5rem;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.city::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.city {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow-y: hidden;
+}
+.city-container {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.city-hidden {
+  position: absolute;
+  top: 15rem;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+}
+.city-arrow {
+  width: 2.75rem;
+  height: 2.75rem;
+  position: absolute;
+  left: 40rem;
+  top: 1rem;
+  cursor: pointer;
+}
+.city-container:hover .city-hidden {
+  opacity: 1;
+}
+
+.city-container:hover .city-img {
+  transform: scale(1.2);
+}
+
+.cities-name {
+  color: white;
+  font-size: 4rem;
+  font-family: "Michroma";
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+
+.city-arrow {
+  width: 2.75rem;
+  height: 2.75rem;
+  cursor: pointer;
+}
+
+.city-container {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+.city-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  z-index: 0;
+}
+
+.city-hidden,
+.city-arrow {
+  position: absolute;
+  z-index: 2;
+}
+
+.section4 {
+  padding: 5rem;
+  background-color: white;
+}
+
+.about-KeyVerge {
+  font-family: "Michroma";
+  opacity: 1;
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.feature-card {
+  text-align: left;
+  background-color: #f7f7f7;
+  padding: 3rem;
+  height: 100%;
+}
+.feature-icon {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.bg-shape:hover  {
+  fill: rgb(202, 175, 22);
+}
+
+.feature-icon .crown-icon:hover   {
+  transform: rotate(-30deg);
+}
+.feature-icon  .user-icon:hover  {
+  transform: rotate(-30deg);
+}
+.feature-icon  .bulb-icon:hover  {
+  transform: rotate(-30deg);
+}
+.feature-icon  .globe-icon:hover {
+  transform: rotate(-30deg);
+}
+.crown-icon {
+  width: 2.5rem;
+  height: auto;
+  width: 4rem;
+  transform-origin: center center;
+}
+.user-icon {
+  width: 2.5rem;
+  height: auto;
+  width: 4rem;
+  transform-origin:center;
+}
+
+.bulb-icon {
+  width: 2.5rem;
+  height: auto;
+  width: 4rem;
+     transform-origin: center center;
+
+}
+
+.globe-icon {
+  width: 2.5rem;
+  height: auto;
+  width: 4rem;
+     transform-origin: center center;
+
+}
+.feature-card h3 {
+  font-family: "Montserrat";
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.feature-card p {
+  font-family: "Montserrat";
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #6c757d;
+}
+
+.building-outline {
+  width: 50rem;
+}
+
+.left-section5 {
+  background-image: url("project-1-keyverge-JanaJalil/building-outline.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left;
+}
+
+
+.experience {
+  font-family: "Michroma";
+  font-size: 3.5rem;
+  text-align: end;
+  padding: 2rem;
+}
+
+.testimonials {
+  background-color: #2d2d2d;
+  padding: 5rem 2rem;
+   position: relative; 
+  z-index: 21 !important;
+}
+
+.test-sec {
+  margin-bottom: 3rem;
+}
+
+.testimonial-title {
+  font-family: "Montserrat";
+  letter-spacing: 2.1px;
+  color: #ffffff;
+  text-transform: uppercase;
+  opacity: 0.8;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.testimonial-note {
+  font-family: "Michroma";
+  letter-spacing: 2px;
+  color: #ffffff;
+  opacity: 1;
+  font-size: 2.5rem;
+  font-weight: 400;
+  max-width: 800px;
+}
+
+.testimonial-images {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.test-img {
+  background-color: #262626 !important;
+  padding: 2rem;
+  font-family: "Montserrat";
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 300;
+  padding-bottom: 1rem;
+  min-height: 425px;
+}
+
+.test-img2 {
+  background-color: #262626;
+  border-radius: 0.5rem;
+  font-family: "Montserrat";
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 1rem;
+  min-width: 300px;
+  min-height: 425px;
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 1;
+}
+
+.img-testimonial {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.img-testimonial2 {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  top: 2rem;
+  left: 2rem;
+}
+
+.client-info {
+  margin-top: 9rem;
+  z-index: 1;
+}
+
+.client-info h4 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  font-family: "Montserrat";
+}
+
+.client-info p {
+  font-size: 1.78rem;
+  opacity: 1;
+  font-weight: 300;
+  font-family: "Montserrat";
+  color: #8d8d8d;
+}
+.client-info2 {
+  margin-top: 9rem;
+  z-index: 1;
+  position: relative;
+  top: 18rem;
+  left: 1.5rem;
+}
+
+.client-info2 h4 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  font-family: "Montserrat";
+}
+
+.client-info2 p {
+  font-size: 1.78rem;
+  opacity: 1;
+  font-weight: 300;
+  font-family: "Montserrat";
+  color: #8d8d8d;
+}
+.testimonial-text {
+  line-height: 1.6;
+  font-family: "Montserrat";
+  letter-spacing: 1.4px;
+  opacity: 1;
+  font-size: 1.25rem;
+  font-weight: 400;
+  text-align: left;
+  margin-top: 2rem;
+
+  z-index: 3;
+  color: #ffffff !important;
+}
+
+.video-testimonial {
+  position: relative;
+  max-width: max-content;
+  object-fit: cover;
+}
+
+.video-container {
+  position: absolute;
+  width: 100%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: #1a1a1a;
+  margin-bottom: 2rem;
+  min-height: 425px;
+}
+
+.testimonial-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  display: block;
+}
+
+.video-over-btn {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.4);
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.video-overlay:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.play-button {
+  background-color: #262626;
+  border: none;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+  font-family: "Montserrat";
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.7;
+}
+
+.play-button:hover {
+  opacity: 0.5;
+}
+
+.video-client h4 {
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #ffffff;
+}
+
+.video-client p {
+  font-size: 1.78rem;
+  opacity: 0.7;
+  font-weight: 300;
+  color: #ffffff;
+}
+
+.section6 {
+  background-color: #ffffff;
+  padding: 5rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.size {
+  position: relative;
+   width: 1.3rem;
+  height: auto;
+}
+.shower {
+  position: relative;
+
+  width: 1.6rem;
+  height: auto;
+}
+
+.bedroom {
+  position: relative;
+ 
+  width: 1.1rem;
+  height: auto;
+}
+.swiper {
+  width: 100%;
+
+  margin: 0 auto;
+}
+
+.mySwiper {
+  width: 100%;
+  max-width: 900px;
+  height: 450px;
+  margin: 0 auto;
+}
+.swiper-slide {
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.stacked-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card-details {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7) 0%,
+    rgba(0, 0, 0, 0) 50%
+  );
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.card-top {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.info-tag {
+  background-color: white;
+  border-radius: 2px;
+  padding: 0.7rem 2.5rem;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Montserrat";
+  font-weight: 500;
+  color: black;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: auto;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.hexagon-icon{
+ clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+  width: 4rem;
+  height: 3rem;
+}
+.flag-icon {
+  width: 4rem;
+  height: 3rem;
+  object-fit: cover;
+}
+.card-location {
+  font-family: "Michroma";
+  font-size: 2.5rem;
+  position: relative;
+}
+.icons1{
+  display: flex;
+  gap:2rem;
+}
+.explore-arrow {
+  width: 2.5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.card-price {
+  font-family: "Michroma";
+  font-size: 2.5rem;
+  text-align: right;
+  margin-top: 1rem;
+}
+.footer {
+  background-color: #2d2d2d;
+}
+.in-touch {
+  font-family: "Michroma";
+  padding: 6rem;
+  font-size: 4rem;
+  color: white;
+}
+
+.footer-body {
+  display: flex;
+}
+.contact-info {
+  color: white;
+}
+.nb,
+.address,
+.email {
+  font-family: "Michroma";
+  font-size: 2rem;
+  font-weight: lighter;
+}
+
+.phone-nb,
+.address-town,
+.email-address {
+  font-family: "Montserrat";
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+.email-info {
+  margin-top: 8rem;
+}
+.end-section {
+  background-color: #000000;
+  padding-top: 6rem;
+}
+.building-footer {
+  margin-bottom: -140px;
+  z-index: 2;
+}
+.About-end {
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  margin-top: 13rem;
+  font-weight: lighter;
+  padding: 1rem;
+}
+.all-rights {
+  font-size: 2rem;
+  color: #686868;
+}
+.fb,
+.ig {
+  width: 3rem;
+  height: 3rem;
+}
+
+.info-row {
+  border-bottom: 0.15rem solid #ffffff;
+}
+
+@media (max-width: 1024px) {
+  .bulb {
+    position: relative;
+    top: 1rem;
+    
+  }
+
+  .crown {
+        position: relative;
+    top: 1rem;
+
+  }
+  .globe{
+     position: relative;
+    top: 1rem;
+  }
+  .user{
+         position: relative;
+    top: 1rem;
+    right:40rem;
+
+  }
+
+  .feature-icon{
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .video-top-title,
+  .video-bottom-title,
+  .experience {
+    font-size: 1.5rem;
+  }
+.feature-icon{
+    display: none;
+  }
+  .video-title {
+    font-size: 2rem;
+  }
+
+  .discover-cities {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-title,
+  .testimonial-note {
+    font-size: 1.5rem;
+  }
+
+   .in-touch {
+    padding: 3rem;
+    font-size: 2.5rem;
+    margin-left: 0;
+  }
+  .contact-info {
+    margin-top: -1rem;
+  }
+  .nb,
+  .address,
+  .email {
+    font-size: 1.4rem;
+  }
+  .phone-nb,
+  .address-town,
+  .email-address {
+    font-size: 1.4rem;
+  }
+  .email-info {
+    margin-top: 1.5rem;
+  }
+  .end-section {
+    padding-top: 2rem;
+  }
+  
+  .all-rights {
+    font-size: 1.4rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 290px;
+    margin-right: 0; 
+  }
+
+  .logo {
+    width: 15rem;
+  }
+
+  .about-KeyVerge{
+        font-size: 2rem;
+  }
+
+  @media (max-width: 768px) {
+
+  .contact-info {
+    margin-top: -1rem;
+  }
+  .nb,
+  .address,
+  .email {
+    font-size: 1.6rem;
+  }
+  .phone-nb,
+  .address-town,
+  .email-address {
+    font-size: 1.6rem;
+  }
+  .email-info {
+    margin-top: 1.5rem;
+  }
+  .end-section {
+    padding-top: 2rem;
+  }
+ 
+  
+  .all-rights {
+    font-size: 1.4rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 150px;
+    margin-right: 0;
+  }
+}
+
+}

@@ -1,0 +1,526 @@
+:root {
+  font-size: 62.5%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+.sec1 {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.about-img-section {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-img-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 2rem 0; 
+}
+
+.navbar-content {
+  width: 90%;
+  max-width: 1200px; 
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  font-size: 1.7rem;
+  background-color: #000000;
+  border-radius: 20rem;
+  padding: 1.5rem 2rem; 
+  box-sizing: border-box; 
+}
+
+.contact {
+  margin-right: 0; 
+}
+
+.navbar-content img {
+  height: 2.5rem;
+}
+
+.About {
+  display: flex;
+  gap: 2rem;
+  margin-left: 0;
+}
+.about-nav {
+  text-decoration: none;
+  color: #ffffff;
+}
+.display-cards {
+  justify-content: center;
+}
+.img-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: black;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+}
+.buy {
+  font-size: 1.5rem;
+  font-family: "Montserrat";
+  color: #ffffff;
+  opacity: 1;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 2rem;
+}
+
+.active-button {
+  font-weight: bold;
+}
+
+.rent {
+  font-size: 1.5rem;
+  font-family: "Montserrat";
+  color: #7f7f7f;
+  opacity: 1;
+  cursor: pointer;
+  margin-left: 2rem;
+}
+
+.search-container {
+  background-color: #2d2d2d;
+  border-radius: 3px;
+  padding: 0.5rem 1rem;
+  margin-left: 2rem;
+}
+
+.search-input::placeholder {
+  color: #7F7F7F;
+  font-style: italic;
+  font-family: " Montserrat";
+  letter-spacing: 0px;
+  font-size: 1.5rem;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.search-input {
+  background-color: #2d2d2d;
+  border: none;
+  color: white;
+  padding: 0;
+  font-size: 1.4rem;
+  font-family: "Montserrat";
+  flex-grow: 1;
+}
+
+
+
+.sort,
+.filter-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  margin-left: 2rem;
+}
+
+.countries-result {
+  font-size: 1.8rem;
+  color: #333;
+  margin: 2rem 0;
+}
+
+
+.sort {
+  width: 2rem;
+}
+.sec2 {
+  margin-bottom: 5rem;
+  padding-top: 3rem; 
+}
+
+.countries-result {
+  font-size: 1.8rem;
+  color: #333;
+  margin: 2rem 0;
+  padding-left: 15px; 
+}
+
+.card {
+  border: none !important; 
+  height: 100%; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between; 
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover;
+}
+
+.card-body {
+  background-color: #2d2d2d;
+  display: grid;
+  grid-template-columns:repeat(4, 1fr);
+  align-items: center; 
+  padding: 0.5rem 0; 
+  height: 60px; 
+  flex-shrink: 0; 
+}
+
+.size {
+  width: 1.8rem; 
+  height: 1.8rem;
+  fill: white; 
+}
+
+.info-tag {
+  color: white;
+  font-size: 1.4rem;
+  display: flex; 
+  align-items: center; 
+  gap: 0.5rem; 
+  padding: 0 0.75rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.info-tag:first-child {
+  border-left: none;
+}
+
+.destination {
+  font-size: 1.8rem;
+  font-family: "Michroma";
+  color: #000000;
+  opacity: 1;
+  margin-top: 0.5rem; 
+  padding-left: 1rem; 
+}
+
+.price {
+  font-size: 2rem;
+  font-family: "Michroma";
+  color: #daa425;
+  opacity: 1;
+  margin-top: 0.5rem; 
+  padding-left: 1rem; 
+  margin-bottom: 1.5rem; 
+}
+
+.img-bottom {
+  background-color: #000000;
+}
+
+.footer {
+  background-color: #2d2d2d;
+}
+.in-touch {
+  font-family: "Michroma";
+  padding: 4rem;
+  font-size: 4rem;
+  color: white;
+}
+
+.footer-body {
+  display: flex;
+}
+.contact-info {
+  color: white;
+}
+.nb,
+.address,
+.email {
+  font-family: "Michroma";
+  font-size: 2rem;
+  font-weight: lighter;
+}
+
+.phone-nb,
+.address-town,
+.email-address {
+  font-family: "Montserrat";
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+.email-info {
+  margin-top: 8rem;
+}
+.end-section {
+  background-color: #000000;
+  padding-top: 6rem;
+}
+.building-footer {
+  margin-bottom: -140px;
+  z-index: 2;
+}
+.About-end {
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  margin-top: 13rem;
+  font-weight: lighter;
+  padding: 1rem;
+}
+.all-rights {
+  font-size: 2rem;
+  color: #686868;
+}
+.fb,
+.ig {
+  width: 3rem;
+  height: 3rem;
+}
+
+.info-row {
+  border-bottom: 0.15rem solid #ffffff;
+}
+
+.offcanvas-title{
+  font-family: "Michroma";
+  color: #000000;
+  font-size: 2rem;
+}
+
+.features{
+color: #000000;
+font-family: "Michroma";
+font-size: 1.2rem;
+}
+.apply-button{
+  background-color:  #2D2D2D;
+  border: none;
+  width: 20rem;
+  height: 3rem;
+  font-family: "Michroma";
+font-size: 1rem;
+color: #FFFFFF;
+margin-left: 4rem;
+margin-bottom: 2rem;
+letter-spacing: 2px;
+
+}
+.features2{
+color: #DAA425;  
+opacity: 1;
+font-family: "Michroma";
+font-size: 1.5rem;
+}
+
+#price1 , #price2 , #price3 , #price4 , #price5 , #price6 , #bedroom1 , #bedroom2 , #bedroom3 {
+  width:1.5rem;
+  height: 1.5rem;
+}
+
+.form-check-label{
+color: #000000;
+opacity: 1;
+font-family: "Michroma";
+font-size: 1.3rem ;
+padding: 0 1rem;
+}
+
+.area-selector {
+  min-width: 200px;
+}
+
+.area-selector label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.area-selector input[type="range"] {
+  width: 100%;
+  -webkit-appearance: none;
+  height: 6px;
+  background:  #DBDADA;
+  border-radius: 5px;
+}
+
+.area-selector input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 50%;
+  background: #d1982c;
+  cursor: pointer;
+}
+
+.area-selector .range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 1.2rem;
+  color: #000;
+  font-family: "Michroma";
+}
+
+
+
+@media (max-width: 768px) {
+  .in-touch {
+    padding: 3rem;
+    font-size: 2.5rem;
+    margin-left: 0; 
+  }
+
+  .navbar {
+    padding-top: 0.5rem; 
+  }
+  .navbar-content {
+    padding: 0.75rem 1rem; 
+    font-size: 1.4rem;
+  }
+  .navbar-content img {
+    height: 1.8rem; 
+  }
+  .About {
+    gap: 0.8rem; 
+  }
+  .about-nav {
+    font-size: 1.1rem; 
+  }
+  .contact-info {
+    margin-top: -1rem;
+  }
+  .nb,
+  .address,
+  .email {
+    font-size: 1.6rem;
+  }
+  .phone-nb,
+  .address-town,
+  .email-address {
+    font-size: 1.6rem;
+  }
+  .email-info {
+    margin-top: 1.5rem;
+  }
+  .end-section {
+    padding-top: 2rem;
+  }
+ 
+  
+  .all-rights {
+    font-size: 1.4rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 150px;
+    margin-right: 0;
+  }
+  .display-cards {
+    display: flex;
+    flex-direction: column !important;
+    
+  }
+  .card {
+    width: 100%; 
+  }
+
+  
+}
+
+
+
+
+
+@media (max-width: 480px) {
+  .in-touch {
+    padding: 3rem;
+    font-size: 2.5rem;
+    margin-left: 0;
+  }
+
+   .navbar-content {
+    padding: 0.5rem 0.75rem; 
+    font-size: 1.1rem; 
+  }
+  .navbar-content img {
+    height: 1.5rem;
+  }
+  .About {
+    gap: 0.5rem; 
+  }
+  .about-nav {
+    font-size: 0.8rem; 
+  }
+  .contact-info {
+    margin-top: -1rem;
+  }
+  .nb,
+  .address,
+  .email {
+    font-size: 1.4rem;
+  }
+  .phone-nb,
+  .address-town,
+  .email-address {
+    font-size: 1.4rem;
+  }
+  .email-info {
+    margin-top: 1.5rem;
+  }
+  .end-section {
+    padding-top: 2rem;
+  }
+  
+  .all-rights {
+    font-size: 1.4rem;
+  }
+  .building-footer {
+    margin-bottom: 1rem;
+    height: 290px;
+    margin-right: 0; 
+  }
+  .search-input {
+    width: auto; 
+  }
+  .card-body {
+    font-size: 1rem;
+  }
+  .destination,
+  .price {
+    font-size: 1.5rem; 
+  }
+}
